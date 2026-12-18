@@ -49,12 +49,15 @@ p a{font-weight:600;text-decoration:underline;text-decoration-color:#a7bedd}
 .hero-art{width:109%;max-width:none;justify-self:center;mix-blend-mode:multiply}
 .label{gap:.7rem;color:var(--blue);font:700 .725rem/1.4 "DM Sans",Arial,sans-serif;letter-spacing:.125em;text-transform:uppercase}
 .label::before{content:"";width:2rem;height:10px;background:radial-gradient(circle at calc(100% - 5px) center,var(--accent) 4.5px,transparent 5px),linear-gradient(var(--accent),var(--accent)) left center/93% 2px no-repeat}
-h1{font-size:clamp(3.3rem,6.85vw,5.4rem);margin-block:1rem .92rem;letter-spacing:-.047em;line-height:1.03;white-space:nowrap}
+.identity{display:flex;align-items:center;gap:clamp(1rem,1.6vw,1.4rem);margin-bottom:1.35rem}
+.portrait{width:clamp(83px,8.55vw,119px);aspect-ratio:1;object-fit:cover;object-position:center 44%;border-radius:50%;box-shadow:0 0 0 1.5px #ccdaec}
+h1{font-size:clamp(2.5rem,4.95vw,4rem);margin-top:.58rem;letter-spacing:-.047em;line-height:1.03;white-space:nowrap}
 h1 span{color:var(--accent)}
 .lead{font-size:clamp(1.04rem,1.5vw,1.17rem);color:var(--ink);letter-spacing:-.022em}
 .lead a{white-space:nowrap;text-decoration:none}
 .lead a:hover{text-decoration:underline}
 .summary{max-width:27em;margin-top:.75rem;font-size:clamp(1rem,1.4vw,1.08rem);line-height:1.58}
+.summary strong{white-space:nowrap}
 .links,.inline,.button{font-size:.88rem;font-weight:600}
 .inline,.button{display:inline-flex;gap:.48rem;line-height:1.25}
 .inline:hover{text-decoration:underline}
@@ -81,7 +84,11 @@ h1 span{color:var(--accent)}
 .play svg{height:1.22rem;width:1.22rem;fill:currentColor}
 .play .pause,.play.playing .start{display:none}
 .play.playing .pause{display:block}
-figcaption{font-size:.89rem;line-height:1.48;margin-top:1rem;min-height:4.44em;text-wrap:pretty}
+figcaption{font-size:.89rem;line-height:1.48;margin-top:1rem;text-wrap:pretty}
+#fig-caption{display:block;min-height:4.44em}
+@media(min-width:1230px){#fig-caption{min-height:3em}}
+.reference{display:block;font-size:.83em;color:#506984;margin-top:.6em}
+.reference a{text-decoration:underline;text-decoration-color:#a7bedd}
 .publication,.about,.contact{grid-template-columns:23% 1fr;gap:4%}
 .publication,.about{padding-block:clamp(3.25rem,5.4vw,5.5rem)}
 .publication{border-bottom:1px solid var(--line)}
@@ -137,7 +144,9 @@ dialog p{overflow-wrap:anywhere;margin-block:1.3rem}
   .topbar{padding:1.25rem 0}
   .topbar nav{gap:clamp(.8rem,3.8vw,2rem)}
   .hero-art{margin-top:2.15rem;width:100%;max-width:555px}
-  h1{font-size:clamp(3rem,12.9vw,5.65rem)}
+  .identity{gap:1.3rem}
+  .portrait{width:clamp(88px,17vw,118px)}
+  h1{font-size:clamp(3rem,9vw,5.15rem)}
   .lead,.summary{font-size:1.12rem;max-width:33em}
   .hero .links{gap:1.5rem;margin-top:1.5rem}
   .hero .links a{font-size:.93rem}
@@ -147,7 +156,8 @@ dialog p{overflow-wrap:anywhere;margin-block:1.3rem}
   .steps{max-width:none}
   .steps button{font-size:.91rem;min-height:2.5rem}
   .play{width:2.9rem;height:2.9rem}
-  figcaption{font-size:.96rem;min-height:3em}
+  figcaption{font-size:.96rem}
+  #fig-caption{min-height:3em}
   .side,.about .label,.contact .label{margin-bottom:1.4rem;padding:0}
   .date{margin-top:.65rem}
   .date span{display:inline}
@@ -161,7 +171,10 @@ dialog p{overflow-wrap:anywhere;margin-block:1.3rem}
   .topbar nav{font-size:clamp(.76rem,3.35vw,.93rem);gap:3.25vw}
   .hero{padding-top:2.75rem}
   .label{font-size:.71rem}
-  h1{font-size:13.8vw;margin:.95rem 0 .85rem}
+  .identity{gap:4vw;margin-bottom:1.1rem}
+  .identity .label{font-size:clamp(.59rem,2.8vw,.74rem)}
+  .portrait{width:21vw}
+  h1{font-size:11.65vw;margin-top:.44rem}
   .lead,.summary{font-size:1.045rem}
   .lead{text-wrap:balance}
   .links,.hero .links{gap:.6rem 1rem}
@@ -172,7 +185,8 @@ dialog p{overflow-wrap:anywhere;margin-block:1.3rem}
   .steps{padding:3px}
   .steps button{font-size:clamp(.69rem,3.15vw,.9rem)}
   .play{width:2.75rem;height:2.75rem}
-  figcaption{min-height:4.44em;font-size:.91rem}
+  figcaption{font-size:.91rem}
+  #fig-caption{min-height:4.44em}
   .contact p{max-width:21em;font-size:.9rem}
   dialog{padding:1.5rem}
 }
@@ -182,7 +196,7 @@ dialog p{overflow-wrap:anywhere;margin-block:1.3rem}
   .hero .links .button{padding-inline:.58rem}
   .topbar nav{gap:2.7vw}
   .mark{width:2.2rem}
-  figcaption{min-height:5.92em}
+  #fig-caption{min-height:5.92em}
 }
 @media(max-width:340px){
   .hero .inline .icon{display:none}
@@ -199,7 +213,8 @@ dialog p{overflow-wrap:anywhere;margin-block:1.3rem}
   .hero,.research,.about,.contact,.publication{padding:1.25rem 0;break-inside:avoid}
   .hero,.research{grid-template-columns:47% 47%;gap:6%}
   .hero-art{width:100%}
-  h1{font-size:3rem}
+  h1{font-size:2rem}
+  .portrait{width:56pt}
   .research h2{font-size:1.7rem}
   .demo{box-shadow:none}
   footer,footer a,footer .label{background:white;color:var(--ink);padding:0}

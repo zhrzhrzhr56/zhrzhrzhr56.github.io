@@ -4,17 +4,17 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Haoran Zhao | Public transport research</title>
-  <meta name="description" content="Haoran Zhao is a PhD student at the University of Sydney studying public transport design, modular buses and the economics of bus services.">
+  <meta name="description" content="Haoran Zhao is a PhD student at the University of Sydney whose research interests include public transport, optimisation and emerging mobilities.">
   <meta name="theme-color" content="#ffffff">
   <link rel="canonical" href="https://zhrzhrzhr56.github.io/">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Haoran Zhao | Public transport research">
-  <meta property="og:description" content="I study how the design of bus services affects passengers’ time and operating costs.">
+  <meta property="og:description" content="I study public transport, optimisation and emerging mobilities at the University of Sydney.">
   <meta property="og:image" content="https://zhrzhrzhr56.github.io/assets/sydney.webp">
   <meta property="og:image:alt" content="An illustration of a bus beside Sydney Harbour">
   <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="site.css">
-  <script defer src="site.js"></script>
+  <link rel="stylesheet" href="site.css?v=2">
+  <script defer src="site.js?v=2"></script>
 </head>
 <body id="top">
   <a class="skip" href="#main">Skip to content</a>
@@ -39,10 +39,15 @@
   <main id="main">
     <section class="wrap hero" aria-labelledby="name">
       <div class="intro">
-        <p class="label">Public transport research</p>
-        <h1 id="name">Haoran Zhao<span>.</span></h1>
+        <div class="identity">
+          <img class="portrait" src="assets/haoran-zhao.jpg" width="171" height="256" alt="Haoran Zhao">
+          <div>
+            <p class="label">Transport research</p>
+            <h1 id="name">Haoran Zhao<span>.</span></h1>
+          </div>
+        </div>
         <p class="lead">I’m a PhD student at the <a href="https://transportlab.sydney.edu.au/home/people/">University of Sydney</a>.</p>
-        <p class="summary">I use mathematical models to study how often buses should run, how big they should be and what those choices mean for passengers and operators.</p>
+        <p class="summary">My research interests are <strong>public transport</strong>, <strong>optimisation</strong> and <strong>emerging mobilities</strong>. I study how bus frequency and vehicle size affect travel times and operating costs.</p>
         <div class="links">
           <a class="button" href="mailto:haoran.zhao@sydney.edu.au"><svg class="icon" aria-hidden="true"><use href="#email"/></svg>Email me</a>
           <a class="inline" href="https://scholar.google.com/citations?user=PlE7nyUAAAAJ&amp;hl=en"><svg class="icon" aria-hidden="true"><use href="#cap"/></svg>Google Scholar</a>
@@ -64,25 +69,39 @@
         <figure class="demo" aria-labelledby="fig-caption">
           <svg class="road" id="bus-scene" viewBox="0 0 680 278" role="img" aria-labelledby="bus-title bus-desc">
             <title id="bus-title">How a modular bus serves a stop</title>
-            <desc id="bus-desc">The orange front pod moves to the stop. A teal pod waiting at the stop joins the front of the two blue pods, which continue along the road.</desc>
+            <desc id="bus-desc">Three glass-sided pods travel as a single bus. The orange front pod detaches and moves to the stop. A teal pod waiting at the stop joins the front of the two blue pods, which continue along the road.</desc>
             <defs>
-              <g id="tyre">
-                <circle r="9.5" fill="#102e53" stroke="white" stroke-width="1.5"/>
-                <circle r="4.7" fill="#cad9ec"/><circle r="2" fill="#35547b"/>
+              <linearGradient id="glass" x2="0.3" y2="1">
+                <stop stop-color="#112c4c"/>
+                <stop offset=".58" stop-color="#2c506a"/>
+                <stop offset="1" stop-color="#08172c"/>
+              </linearGradient>
+              <g id="seated" fill="#dfedff">
+                <circle cx="-3" cy="-20" r="4.3"/>
+                <path d="M-5-15Q-9-15-8-10L-6 0Q-5 3-1 3H6L9 12H13L10 0Q9-2 7-2H1L0-8 5-5H11V-8L6-9 0-14Q-1-15-5-15"/>
+              </g>
+              <g id="joint">
+                <rect x="-9" y="-38" width="18" height="50" rx="2" fill="#172e47"/>
+                <path d="M-4-37V11M0-37V11M4-37V11" stroke="#6c8097" stroke-width="1.6"/>
               </g>
               <g id="pod">
-                <rect x="-36" y="-26" width="55" height="6" fill="currentColor" rx="3"/>
-                <path d="M-41-12Q-41-23-30-23H23Q36-23 40-10L42 5V8Q42 16 32 16H-33Q-41 16-41 8Z" fill="currentColor"/>
-                <path d="M-40 4H41V7H-40Z" fill="white" opacity=".93"/>
-                <path d="M-36-12Q-36-18-29-18H21Q32-18 35-10L37 0H-36Z" fill="#092950"/>
-                <g fill="#cdf0fa">
-                  <path d="M-33-11Q-33-15-28-15H-17V-3H-33Z"/>
-                  <path d="M-14-15H0V-3H-14ZM3-15H17V-3H3ZM20-15Q30-15 32-9L33-3H20Z"/>
+                <ellipse cx="0" cy="23" rx="39" ry="2.4" fill="#173a62" opacity=".14"/>
+                <g fill="#12243a">
+                  <circle cx="-28" cy="16" r="8"/><circle cx="25" cy="16" r="8"/>
+                  <path d="M-29 15H25V20H-29Z"/>
                 </g>
-                <path d="M-20-15h2l-7 12h-2zm30 0h4L7-3H3Z" fill="white" opacity=".7"/>
-                <path d="M-41 0h3V5H-41Z" fill="#ffce8b"/>
-                <rect x="36" y="7" width="6" height="3" rx="1.5" fill="#fff9e3"/>
-                <use href="#tyre" x="-25" y="14"/><use href="#tyre" x="25" y="14"/>
+                <g fill="#99afc9"><circle cx="-28" cy="16" r="4.8"/><circle cx="25" cy="16" r="4.8"/></g>
+                <g transform="skewX(-4.5)">
+                  <rect x="-40" y="-46" width="80" height="64" rx="8.5" fill="currentColor"/>
+                  <rect x="-35.8" y="-41.7" width="71.6" height="54.5" rx="5" fill="url(#glass)" stroke="#fff" stroke-opacity=".72" stroke-width="1"/>
+                  <g opacity=".82">
+                    <use href="#seated" x="-16"/><use href="#seated" transform="translate(17 0) scale(-1 1)"/>
+                  </g>
+                  <path d="M-34-37Q-34-40-30-40H-1L-27 11H-30Q-34 11-34 7Z" fill="white" opacity=".12"/>
+                  <path d="M5-40H13L-13 11H-21ZM28-40H31Q34-40 34-37L10 11H2Z" fill="#fff" opacity=".09"/>
+                  <path d="M-34.5-34v-2a4 4 0 0 1 4-4H29" stroke="#fff" opacity=".55" fill="none"/>
+                  <path d="M-34 6H34L32 12H-32Z" fill="#0b192d" opacity=".56"/>
+                </g>
               </g>
               <g id="tree">
                 <path d="M-25-26Q-37-32-29-50Q-24-61-19-61Q-25-90-6-93Q17-99 19-70Q35-60 28-40Q20-16-25-26" fill="#d6e5f5"/>
@@ -114,12 +133,13 @@
             <path d="M12 142H668M12 243H668" stroke="#c2d5e9" stroke-dasharray="20 16" stroke-width="2.5"/>
             <path d="M230 200C288 200 323 100 365 100S470 200 538 200" stroke="#96aec6" fill="none" stroke-width="2.6" stroke-dasharray="6 7"/>
             <use href="#scene-arrow" x="453" y="187"/><use href="#scene-arrow" x="565" y="187"/>
-            <g id="through" transform="translate(50 200)" color="#174ca0">
-              <path d="M34 6h22" stroke="#0b2955" stroke-width="7"/>
+            <g id="through" transform="translate(50 200)" color="#1963c4">
+              <use href="#joint" x="45"/>
+              <use href="#joint" x="135" id="front-joint"/>
               <use href="#pod"/><use href="#pod" x="90"/>
             </g>
             <g id="alighting" transform="translate(230 200)" color="#ef4c14"><use href="#pod"/></g>
-            <g id="boarding" transform="translate(365 100)" color="#008675"><use href="#pod"/></g>
+            <g id="boarding" transform="translate(365 100)" color="#009b84"><use href="#pod"/></g>
           </svg>
           <div class="controller" hidden>
             <div class="steps" role="group" aria-label="Show a stage of the bus journey">
@@ -131,7 +151,10 @@
               <svg viewBox="0 0 24 24" aria-hidden="true"><path class="start" d="M7 4v16l13-8Z"/><path class="pause" d="M6 5h4v14H6zm8 0h4v14h-4z"/></svg>
             </button>
           </div>
-          <figcaption id="fig-caption" aria-live="polite">Passengers getting off move to the orange front pod. New passengers board the teal pod at the stop.</figcaption>
+          <figcaption>
+            <span id="fig-caption" aria-live="polite">Passengers getting off move into the orange front pod. New passengers board the teal pod at the stop.</span>
+            <span class="reference">Pod design inspired by <a href="https://www.get-next.com/en/pod/">NExT’s NX modular vehicles</a>.</span>
+          </figcaption>
         </figure>
       </div>
     </section>

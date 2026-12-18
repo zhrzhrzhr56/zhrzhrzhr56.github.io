@@ -7,10 +7,11 @@ const play = get('.play');
 const caption = get('#fig-caption');
 const descriptions = [
   caption.textContent,
-  'The orange pod pulls over. The teal pod leaves the stop, and both blue pods keep moving.',
-  'The teal pod joins the front of the bus. The orange pod stays at the stop to pick up passengers for the next bus.'
+  'The orange pod detaches and pulls over. The teal pod leaves the stop as the two blue pods continue together.',
+  'The teal pod docks at the front. The orange pod stays at the stop and will join the next bus.'
 ];
 const through = get('#through');
+const joint = get('#front-joint');
 const alighting = get('#alighting');
 const boarding = get('#boarding');
 const reduced = matchMedia('(prefers-reduced-motion: reduce)');
@@ -40,8 +41,11 @@ function draw(t) {
   const leaving = t < launch
     ? 365 + 395 * t * t / (2 * launch)
     : x + 180 + gap * (1 - ease(launch, 1, t));
+  // Only show the passage once the adjacent pods are aligned.
+  const coupled = 1 - ease(0, .045, t) + ease(.955, 1, t);
+  joint.setAttribute('opacity', coupled);
   through.setAttribute('transform', 'translate(' + x + ' 200)');
-  alighting.setAttribute('transform', 'translate(' + arriving + ' ' + (200 - 100 * ease(0, .44, t)) + ')');
+  alighting.setAttribute('transform', 'translate(' + arriving + ' ' + (200 - 100 * ease(0, .40, t)) + ')');
   boarding.setAttribute('transform', 'translate(' + leaving + ' ' + (100 + 100 * ease(.09, .73, t)) + ')');
 }
 
