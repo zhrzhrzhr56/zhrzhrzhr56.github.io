@@ -1,0 +1,183 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Haoran Zhao | Public transport research</title>
+  <meta name="description" content="Haoran Zhao is a PhD student at the University of Sydney studying public transport design, modular buses and the economics of bus services.">
+  <meta name="theme-color" content="#ffffff">
+  <link rel="canonical" href="https://zhrzhrzhr56.github.io/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Haoran Zhao | Public transport research">
+  <meta property="og:description" content="I study how the design of bus services affects passengers’ time and operating costs.">
+  <meta property="og:image" content="https://zhrzhrzhr56.github.io/assets/sydney.webp">
+  <meta property="og:image:alt" content="An illustration of a bus beside Sydney Harbour">
+  <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="site.css">
+  <script defer src="site.js"></script>
+</head>
+<body id="top">
+  <a class="skip" href="#main">Skip to content</a>
+  <svg class="symbols" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="out" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></symbol>
+    <symbol id="email" viewBox="0 0 24 24"><rect x="2" y="4.5" width="20" height="15" rx="2.3"/><path d="m3 6 9 7 9-7"/></symbol>
+    <symbol id="cap" viewBox="0 0 24 24"><path d="M1 9 12 3.5 23 9l-11 5.5zM5 11v6c4 3.3 10 3.3 14 0v-6M22.5 9v7"/></symbol>
+    <symbol id="git" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M12 .7a11.6 11.6 0 0 0-3.7 22.6c.6.1.8-.3.8-.6v-2.2c-3.2.7-3.9-1.3-3.9-1.3-.5-1.4-1.3-1.7-1.3-1.7-1.1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.7 1.3 3.4 1 .1-.8.4-1.3.7-1.6-2.6-.3-5.3-1.3-5.3-5.8 0-1.3.5-2.3 1.2-3.1-.1-.3-.5-1.5.1-3.1 0 0 .9-.3 3.2 1.2a11.1 11.1 0 0 1 5.8 0c2.3-1.5 3.2-1.2 3.2-1.2.6 1.6.2 2.8.1 3.1.7.8 1.2 1.8 1.2 3.1 0 4.5-2.7 5.5-5.3 5.8.4.4.8 1.1.8 2.2v3.1c0 .3.2.7.8.6A11.6 11.6 0 0 0 12 .7Z"/></symbol>
+    <symbol id="up" viewBox="0 0 24 24"><path d="M12 21V3m-8 8 8-8 8 8"/></symbol>
+    <symbol id="quote" viewBox="0 0 24 24"><path d="M3 13c0-5 2-7 6-8v3c-2 .8-3 2-3 4h4v7H3zm11 0c0-5 2-7 6-8v3c-2 .8-3 2-3 4h4v7h-7z"/></symbol>
+    <symbol id="copy" viewBox="0 0 24 24"><rect x="8" y="8" width="13" height="13" rx="2"/><path d="M16 5V3H3v13h2"/></symbol>
+  </svg>
+  <header class="wrap topbar">
+    <a class="mark" href="#top" aria-label="Haoran Zhao, home"><img src="assets/mark.svg" width="56" height="37" alt=""></a>
+    <nav aria-label="Main navigation">
+      <a href="#research">Research</a>
+      <a href="#publication">Publication</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+  <main id="main">
+    <section class="wrap hero" aria-labelledby="name">
+      <div class="intro">
+        <p class="label">Public transport research</p>
+        <h1 id="name">Haoran Zhao<span>.</span></h1>
+        <p class="lead">I’m a PhD student at the <a href="https://transportlab.sydney.edu.au/home/people/">University of Sydney</a>.</p>
+        <p class="summary">I use mathematical models to study how often buses should run, how big they should be and what those choices mean for passengers and operators.</p>
+        <div class="links">
+          <a class="button" href="mailto:haoran.zhao@sydney.edu.au"><svg class="icon" aria-hidden="true"><use href="#email"/></svg>Email me</a>
+          <a class="inline" href="https://scholar.google.com/citations?user=PlE7nyUAAAAJ&amp;hl=en"><svg class="icon" aria-hidden="true"><use href="#cap"/></svg>Google Scholar</a>
+          <a class="inline" href="https://github.com/zhrzhrzhr56"><svg class="icon" aria-hidden="true"><use href="#git"/></svg>GitHub</a>
+        </div>
+      </div>
+      <img class="hero-art" src="assets/sydney.webp" width="1536" height="1024" fetchpriority="high" alt="A blue and orange bus passing Sydney Harbour, with the Harbour Bridge and Opera House behind it.">
+    </section>
+
+    <section class="feature" id="research" aria-labelledby="question">
+      <div class="wrap research">
+        <div>
+          <p class="label">Research</p>
+          <h2 id="question">Can a bus serve a stop without stopping?</h2>
+          <p>Imagine you’re on a bus made of connected pods. If you’re getting off at the next stop, you move to the front pod. It pulls over while everyone travelling further keeps moving.</p>
+          <p>A waiting pod takes its place, bringing new passengers on board. This is the idea behind a <strong>stop-less autonomous modular (SLAM) bus</strong>.</p>
+          <a class="inline more" href="#publication">What we found <svg class="icon" aria-hidden="true"><use href="#up"/></svg></a>
+        </div>
+        <figure class="demo" aria-labelledby="fig-caption">
+          <svg class="road" id="bus-scene" viewBox="0 0 680 278" role="img" aria-labelledby="bus-title bus-desc">
+            <title id="bus-title">How a modular bus serves a stop</title>
+            <desc id="bus-desc">The orange front pod moves to the stop. A teal pod waiting at the stop joins the front of the two blue pods, which continue along the road.</desc>
+            <defs>
+              <g id="tyre">
+                <circle r="9.5" fill="#102e53" stroke="white" stroke-width="1.5"/>
+                <circle r="4.7" fill="#cad9ec"/><circle r="2" fill="#35547b"/>
+              </g>
+              <g id="pod">
+                <rect x="-36" y="-26" width="55" height="6" fill="currentColor" rx="3"/>
+                <path d="M-41-12Q-41-23-30-23H23Q36-23 40-10L42 5V8Q42 16 32 16H-33Q-41 16-41 8Z" fill="currentColor"/>
+                <path d="M-40 4H41V7H-40Z" fill="white" opacity=".93"/>
+                <path d="M-36-12Q-36-18-29-18H21Q32-18 35-10L37 0H-36Z" fill="#092950"/>
+                <g fill="#cdf0fa">
+                  <path d="M-33-11Q-33-15-28-15H-17V-3H-33Z"/>
+                  <path d="M-14-15H0V-3H-14ZM3-15H17V-3H3ZM20-15Q30-15 32-9L33-3H20Z"/>
+                </g>
+                <path d="M-20-15h2l-7 12h-2zm30 0h4L7-3H3Z" fill="white" opacity=".7"/>
+                <path d="M-41 0h3V5H-41Z" fill="#ffce8b"/>
+                <rect x="36" y="7" width="6" height="3" rx="1.5" fill="#fff9e3"/>
+                <use href="#tyre" x="-25" y="14"/><use href="#tyre" x="25" y="14"/>
+              </g>
+              <g id="tree">
+                <path d="M-25-26Q-37-32-29-50Q-24-61-19-61Q-25-90-6-93Q17-99 19-70Q35-60 28-40Q20-16-25-26" fill="#d6e5f5"/>
+                <path d="M0 0V-71M0-35l13-16M0-49l-11-16" fill="none" stroke="#5379a7" stroke-width="2.7" stroke-linecap="round"/>
+              </g>
+              <pattern id="panes" width="12" height="13" patternUnits="userSpaceOnUse"><rect width="5" height="6" x="3" y="3" fill="#c6d9ed"/></pattern>
+              <g id="scene-arrow" stroke="#7496b7" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" fill="none">
+                <path d="m0-8 8 8-8 8m12-16 8 8-8 8"/>
+              </g>
+            </defs>
+            <!-- The stop sits above the through lane in this schematic elevation. -->
+            <g fill="#f3f7fc" stroke="#ccdced" stroke-width="1.6" stroke-linejoin="round">
+              <path d="M25 124V79h27V56h21V40h51v50h22V70h49V45h31V27h44v97m200 0V40h43v27h19V41h12V26h17v15h12v48h51v-9h30v44"/>
+              <path fill="url(#panes)" stroke="none" d="M78 44h42v80H78zm121 7h23v73h-23zm32-19h34v92h-34zm245 14h31v78h-31zm65 1h24v77h-24z"/>
+            </g>
+            <use href="#tree" x="54" y="124"/><use href="#tree" transform="translate(112 124) scale(.73)"/>
+            <use href="#tree" x="179" y="124"/><use href="#tree" x="583" y="124"/>
+            <use href="#tree" transform="translate(635 124) scale(.7)"/>
+            <g stroke="#0a3976" stroke-width="3" stroke-linecap="round">
+              <path d="M305 124V51H426V124" fill="#ecf5ff"/>
+              <path d="M298 51h135v-7q0-5-6-5H304q-6 0-6 5Z" fill="#0a3976"/>
+              <path d="M319 64h92M365 64v59M280 124V46"/>
+              <rect x="263" y="26" width="34" height="34" rx="8" fill="#0a3976"/>
+              <path d="M272 50V38q0-4 4-4h8q4 0 4 4v12Zm2 0v3m12-3v3" fill="none" stroke="white" stroke-width="2.5"/>
+              <path d="M274 38h12v6h-12z" stroke="none" fill="white"/>
+              <path d="M274 47h1m10 0h1" stroke="white" stroke-width="1.5"/>
+            </g>
+            <path d="M12 124H668M12 224H668" fill="none" stroke="#9cb7d4" stroke-width="2.5" stroke-linecap="round"/>
+            <path d="M12 142H668M12 243H668" stroke="#c2d5e9" stroke-dasharray="20 16" stroke-width="2.5"/>
+            <path d="M230 200C288 200 323 100 365 100S470 200 538 200" stroke="#96aec6" fill="none" stroke-width="2.6" stroke-dasharray="6 7"/>
+            <use href="#scene-arrow" x="453" y="187"/><use href="#scene-arrow" x="565" y="187"/>
+            <g id="through" transform="translate(50 200)" color="#174ca0">
+              <path d="M34 6h22" stroke="#0b2955" stroke-width="7"/>
+              <use href="#pod"/><use href="#pod" x="90"/>
+            </g>
+            <g id="alighting" transform="translate(230 200)" color="#ef4c14"><use href="#pod"/></g>
+            <g id="boarding" transform="translate(365 100)" color="#008675"><use href="#pod"/></g>
+          </svg>
+          <div class="controller" hidden>
+            <div class="steps" role="group" aria-label="Show a stage of the bus journey">
+              <button data-step="0" aria-pressed="true">Approach</button>
+              <button data-step="1" aria-pressed="false">Exchange</button>
+              <button data-step="2" aria-pressed="false">Continue</button>
+            </div>
+            <button class="play" aria-label="Play animation" title="Play animation">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path class="start" d="M7 4v16l13-8Z"/><path class="pause" d="M6 5h4v14H6zm8 0h4v14h-4z"/></svg>
+            </button>
+          </div>
+          <figcaption id="fig-caption" aria-live="polite">Passengers getting off move to the orange front pod. New passengers board the teal pod at the stop.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="wrap publication" id="publication" aria-labelledby="paper">
+      <div class="side">
+        <p class="label">Publication</p>
+        <p class="date">Published online <span>November 2026</span></p>
+      </div>
+      <article>
+        <h2 id="paper"><a href="https://doi.org/10.1016/j.tre.2026.105371">Analytical modeling of a stop-less modular bus line: Optimization, feasibility, and economies of scale</a></h2>
+        <p class="authors"><strong>Haoran Zhao</strong>, Neema Nassir and Andres Fielbaum</p>
+        <p class="journal"><cite>Transportation Research Part E: Logistics and Transportation Review</cite>, 218, 105371 (February 2027)</p>
+        <p>Our model suggests that stop-less buses work best at intermediate levels of demand. At low demand, the cost of keeping a pod at every stop is spread over too few riders. At very high demand, more people can arrive between buses than one pod can carry, even when buses run as often as the exchange allows.</p>
+        <div class="links">
+          <a class="button" href="https://doi.org/10.1016/j.tre.2026.105371">Read the paper <svg class="icon" aria-hidden="true"><use href="#out"/></svg></a>
+          <button class="inline" id="cite" hidden><svg class="icon" aria-hidden="true"><use href="#quote"/></svg>Cite this paper</button>
+          <a class="inline" href="zhao-2027.bib" download>Download BibTeX</a>
+        </div>
+      </article>
+    </section>
+
+    <section class="wrap about" id="about" aria-labelledby="bio">
+      <h2 class="label" id="bio">About me</h2>
+      <div>
+        <p>I joined the <a href="https://transportlab.sydney.edu.au/home/research/share/">TransportLab</a> in the School of Civil Engineering at the University of Sydney in 2024. I work with <a href="https://andresfielbaum.com/team/">Dr Andrés Fielbaum</a> on public transport design and the economics of emerging transport technologies.</p>
+        <p>I completed my bachelor’s and master’s degrees at Tongji University in Shanghai. I’m also interested in how on-demand ridepooling can complement public transport.</p>
+        <a class="inline" href="https://orcid.org/0009-0000-1679-6240">ORCID <svg class="icon" aria-hidden="true"><use href="#out"/></svg></a>
+      </div>
+    </section>
+  </main>
+  <footer id="contact">
+    <div class="wrap">
+      <div class="contact">
+        <h2 class="label">Contact</h2>
+        <div><a class="address" href="mailto:haoran.zhao@sydney.edu.au">haoran.zhao@sydney.edu.au <svg class="icon" aria-hidden="true"><use href="#out"/></svg></a>
+        <p>School of Civil Engineering · University of Sydney, Australia</p></div>
+      </div>
+      <div class="bottom"><span>© Haoran Zhao</span><a class="inline" href="#top">Back to top <svg class="icon" aria-hidden="true"><use href="#up"/></svg></a></div>
+    </div>
+  </footer>
+  <dialog aria-labelledby="cite-title">
+    <form method="dialog"><button class="close" aria-label="Close citation">×</button></form>
+    <h2 id="cite-title">Cite this paper</h2>
+    <p id="citation">Zhao, H., Nassir, N., &amp; Fielbaum, A. (2027). Analytical modeling of a stop-less modular bus line: Optimization, feasibility, and economies of scale. Transportation Research Part E: Logistics and Transportation Review, 218, 105371. https://doi.org/10.1016/j.tre.2026.105371</p>
+    <button class="button" id="copy-cite"><svg class="icon" aria-hidden="true"><use href="#copy"/></svg><span aria-live="polite">Copy citation</span></button>
+  </dialog>
+</body>
+</html>
