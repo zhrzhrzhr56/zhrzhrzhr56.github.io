@@ -107,17 +107,50 @@ play.addEventListener('click', () => {
 });
 controls.hidden = false;
 
-const dialog = get('dialog');
+const example = get('#research');
+example.addEventListener('toggle', () => { if (!example.open) stop(); });
+function openExample() {
+  if (location.hash === '#research') example.open = true;
+}
+window.addEventListener('hashchange', openExample);
+openExample();
+
+const menu = get('#menu-toggle');
+const navigation = get('#nav');
+const narrow = matchMedia('(max-width: 650px)');
+function setMenu(open) {
+  menu.hidden = !narrow.matches;
+  navigation.hidden = narrow.matches && !open;
+  menu.setAttribute('aria-expanded', String(open));
+}
+setMenu(false);
+narrow.addEventListener('change', () => setMenu(false));
+menu.addEventListener('click', () => setMenu(navigation.hidden));
+navigation.addEventListener('click', event => {
+  if (event.target.closest('a')) setMenu(false);
+});
+document.addEventListener('keydown', event => {
+  if (event.key === 'Escape' && narrow.matches && !navigation.hidden) {
+    setMenu(false);
+    menu.focus();
+  }
+});
+
+const dialog = get('#cite-dialog');
 if (typeof dialog.showModal === 'function') {
-  const cite = get('#cite');
   const copy = get('#copy-cite');
   const label = copy.querySelector('span');
   const reference = get('#citation');
-  cite.hidden = false;
-  cite.addEventListener('click', () => {
-    label.textContent = 'Copy citation';
-    dialog.showModal();
-  });
+  for (const cite of document.querySelectorAll('button.cite')) {
+    const article = cite.closest('article');
+    cite.hidden = false;
+    cite.setAttribute('aria-label', 'Cite ' + article.querySelector('h3').textContent);
+    cite.addEventListener('click', () => {
+      reference.textContent = article.querySelector('.reference-text').content.textContent.trim();
+      label.textContent = 'Copy citation';
+      dialog.showModal();
+    });
+  }
   copy.addEventListener('click', async () => {
     try {
       await navigator.clipboard.writeText(reference.textContent);
