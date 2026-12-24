@@ -86,9 +86,9 @@ time{white-space:nowrap}
 .degrees div:not(:last-child)::after{content:"";position:absolute;left:.32rem;top:.8rem;height:100%;width:2px;background:#a9ccc6}
 .degrees div::before{content:"";position:absolute;left:0;top:.53rem;width:.75rem;height:.75rem;box-sizing:border-box;border:2px solid var(--accent);border-radius:50%;background:white;z-index:1}
 .degrees div:first-child::before{background:var(--accent)}
-.degrees dt{font:540 1.3rem/1.3 var(--serif);color:var(--ink);letter-spacing:-.02em}
+.degrees dt{font:540 1.3rem/1.3 var(--serif);color:var(--ink);letter-spacing:-.02em;text-wrap:balance}
 .degrees dd{margin:0;font-weight:500;color:var(--body)}
-.degrees dd span{display:block;font-size:.88rem;color:#526979;font-weight:400}
+.degrees dd span{display:block;font-size:.88rem;color:#206e65;font-weight:550;font-variant-numeric:tabular-nums}
 
 .publication h2,.conferences h2{font-size:clamp(2.1rem,3.4vw,2.9rem);margin-bottom:2.2rem}
 .publication h2 span{color:#346f70}
@@ -192,7 +192,7 @@ dialog p{overflow-wrap:anywhere;margin-block:1.3rem}
   .hero .links a{font-size:.93rem}
   .profile h2{margin-bottom:1.2rem}
   .education{margin-top:2rem;border-top:1px solid var(--line);padding-top:2.25rem}
-  .degrees div{grid-template-columns:38% 1fr;gap:.7rem;align-items:baseline}
+  .degrees div{grid-template-columns:46% 1fr;gap:1rem;align-items:baseline}
   .degrees div:not(:last-child){padding-bottom:1.5rem}
   .paper-meta{display:flex;flex-wrap:wrap;align-items:baseline;gap:.4rem 1rem;margin-bottom:.75rem;padding:0}
   .paper-meta time{margin:0}
@@ -206,6 +206,8 @@ dialog p{overflow-wrap:anywhere;margin-block:1.3rem}
 }
 @media(max-width:650px){
   .topbar{padding:.85rem 0;flex-wrap:wrap}
+  .degrees div{grid-template-columns:1fr;gap:.18rem}
+  .degrees div:not(:last-child){padding-bottom:1.3rem}
   .topbar nav{width:100%;display:grid;grid-template-columns:1fr;font-size:1rem;gap:0;padding:.55rem 0}
   .topbar nav a{padding:.68rem .1rem;border-top:1px solid var(--line)}
   .topbar nav a::after{display:none}
@@ -224,8 +226,6 @@ dialog p{overflow-wrap:anywhere;margin-block:1.3rem}
 @media(max-width:535px){
   .wrap{width:89%}
   .mark{width:2.6rem}
-  .degrees div{grid-template-columns:1fr;gap:.18rem}
-  .degrees div:not(:last-child){padding-bottom:1.3rem}
   .hero{padding-top:2.6rem}
   .label{font-size:.71rem}
   .intro .identity{gap:4vw;margin-bottom:1.1rem}
